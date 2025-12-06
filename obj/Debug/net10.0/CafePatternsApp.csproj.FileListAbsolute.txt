@@ -1,0 +1,14 @@
+/Users/yerassylzhanibek/CafePatterns/CafePatternsApp/bin/Debug/net10.0/CafePatternsApp
+/Users/yerassylzhanibek/CafePatterns/CafePatternsApp/bin/Debug/net10.0/CafePatternsApp.deps.json
+/Users/yerassylzhanibek/CafePatterns/CafePatternsApp/bin/Debug/net10.0/CafePatternsApp.runtimeconfig.json
+/Users/yerassylzhanibek/CafePatterns/CafePatternsApp/bin/Debug/net10.0/CafePatternsApp.dll
+/Users/yerassylzhanibek/CafePatterns/CafePatternsApp/bin/Debug/net10.0/CafePatternsApp.pdb
+/Users/yerassylzhanibek/CafePatterns/CafePatternsApp/obj/Debug/net10.0/CafePatternsApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/yerassylzhanibek/CafePatterns/CafePatternsApp/obj/Debug/net10.0/CafePatternsApp.AssemblyInfoInputs.cache
+/Users/yerassylzhanibek/CafePatterns/CafePatternsApp/obj/Debug/net10.0/CafePatternsApp.AssemblyInfo.cs
+/Users/yerassylzhanibek/CafePatterns/CafePatternsApp/obj/Debug/net10.0/CafePatternsApp.csproj.CoreCompileInputs.cache
+/Users/yerassylzhanibek/CafePatterns/CafePatternsApp/obj/Debug/net10.0/CafePatternsApp.dll
+/Users/yerassylzhanibek/CafePatterns/CafePatternsApp/obj/Debug/net10.0/refint/CafePatternsApp.dll
+/Users/yerassylzhanibek/CafePatterns/CafePatternsApp/obj/Debug/net10.0/CafePatternsApp.pdb
+/Users/yerassylzhanibek/CafePatterns/CafePatternsApp/obj/Debug/net10.0/CafePatternsApp.genruntimeconfig.cache
+/Users/yerassylzhanibek/CafePatterns/CafePatternsApp/obj/Debug/net10.0/ref/CafePatternsApp.dll
